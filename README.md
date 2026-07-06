@@ -4,8 +4,8 @@
 
 ## Живое демо
 
-- GitHub Pages: https://emoread23.github.io/project852/
-- Быстрый просмотр: https://raw.githack.com/emoread23/project852/main/index.html
+- Открыть демо: https://htmlpreview.github.io/?https://github.com/emoread23/project852/blob/main/index.html
+- GitHub Pages после включения в настройках: https://emoread23.github.io/project852/
 
 ## Что показывает демо
 
